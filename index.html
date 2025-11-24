@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedCheck - Internet Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+
+<body>
+    <div id="particles-js"></div>
+    <div class="app-container">
+        <header>
+            <h1>SpeedCheck</h1>
+            <p>Internet Speed Test</p>
+            <div class="server-badge">
+                <i class="fas fa-globe"></i> <span id="server-location">Detecting Server...</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="gauge-container">
+                <div class="gauge-track"></div>
+                <div class="gauge-needle" id="gauge-needle"></div>
+                <div class="gauge-center"></div>
+                <div class="gauge-cover">
+                    <div class="speed-display">
+                        <div id="speed-value">0.00</div>
+                        <div id="speed-unit">Mbps</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-text" id="status-text">Ready</div>
+
+            <button class="start-btn" id="start-btn">GO</button>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-wifi"></i></div>
+                    <div class="stat-label">Ping</div>
+                    <div class="stat-value" id="ping-value">--</div>
+                    <div class="stat-unit">ms</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="stat-label">Jitter</div>
+                    <div class="stat-value" id="jitter-value">--</div>
+                    <div class="stat-unit">ms</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-download"></i></div>
+                    <div class="stat-label">Download</div>
+                    <div class="stat-value" id="download-value">--</div>
+                    <div class="stat-unit">Mbps</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-upload"></i></div>
+                    <div class="stat-label">Upload</div>
+                    <div class="stat-value" id="upload-value">--</div>
+                    <div class="stat-unit">Mbps</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Jeopardy Apps</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
